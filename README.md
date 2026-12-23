@@ -23,6 +23,7 @@ This is a public site for hosting simple web test targets, visualizers and publi
 - [Testing context model assessment](https://qe-at-cgi-fi.github.io/context-modeling/)
 - [Quality culture assessment](https://qe-at-cgi-fi.github.io/quality-culture-assessment/)
 - [Impact mapping](https://qe-at-cgi-fi.github.io/impact-mapping/)
+- [Causal modeling](https://qe-at-cgi-fi.github.io/causal-modeling/)
 - [CliftonStrengths](https://qe-at-cgi-fi.github.io/cliftonstrengths/)
 - [People coverage](https://qe-at-cgi-fi.github.io/people-coverage/)
 - [Inkling todo](https://qe-at-cgi-fi.github.io/inkling/)
